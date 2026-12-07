@@ -103,6 +103,14 @@
   const img = $('#tortaImg'), del = $('#delantal'), bin = $('.bolsillo__in');
   let idx = 0, ocupado = false, kit = null;
   const desde = (t) => { const ps = (t.variantes || []).map(v => v.precio).filter(x => x != null); return ps.length ? 'desde ' + fmt(Math.min(...ps)) : 'Precio a confirmar'; };
+  const bols = $('.bolsillo'), cose = $('.bolsillo__cose rect');
+  function coserBolsillo() {
+    if (reduce) return;
+    const r = bols.getBoundingClientRect(); const w = r.width - 12, h = r.height - 12;
+    cose.setAttribute('width', w); cose.setAttribute('height', h);
+    bols.style.setProperty('--l', Math.ceil(2 * (w + h)));
+    bols.classList.remove('cose'); void bols.offsetWidth; bols.classList.add('cose');
+  }
   function pintar(i, dir) {
     const t = TORTAS[i];
     const poner = () => {
@@ -116,6 +124,7 @@
       $('#bPrecio').textContent = desde(t);
       $('#bDato').textContent = (i + 1) + ' / ' + TORTAS.length;
       bin.classList.remove('cambia'); void bin.offsetWidth; bin.classList.add('cambia');
+      coserBolsillo();
       $$('.ficha').forEach(f => f.setAttribute('aria-selected', String(f.dataset.cat === t.estilo)));
       setTimeout(() => { ocupado = false; }, 260);
     };
@@ -214,7 +223,10 @@
   const enPantalla = new Set();
   const pillSegunVista = () => { if (abiertos) return; html.classList.toggle('sin-pill', celu() && enPantalla.size > 0); };
   const ioPill = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? enPantalla.add(e.target) : enPantalla.delete(e.target)); pillSegunVista(); }, { threshold: .15 });
-  ioPill.observe($('.hero')); ioPill.observe($('.escena'));
+  ioPill.observe($('.hero')); ioPill.observe($('.escena')); ioPill.observe($('.pie'));
+  const tope = $('#tope');
+  const fondoTope = () => tope.classList.toggle('con-fondo', scrollY > innerHeight * .6);
+  addEventListener('scroll', () => requestAnimationFrame(fondoTope), { passive: true }); fondoTope();
 
   /* ---------- entradas al hacer scroll ---------- */
   const ioRv = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visto'); ioRv.unobserve(en.target); } }), { threshold: .18 });
