@@ -5,7 +5,7 @@
  "pais": "AR",
  "idioma": "es",
  "modo": "demo",
- "demoVersion": 2,
+ "demoVersion": 3,
  "whatsapp": "",
  "instagram": "andrabakery",
  "prefijoPedido": "AN",
@@ -253,12 +253,12 @@
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 117000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 163000
      }
     ]
    },
@@ -274,17 +274,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 98000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 135000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 188000
      }
     ]
    },
@@ -300,17 +300,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 112000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 155000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 215000
      }
     ]
    },
@@ -326,17 +326,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 135000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 186000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 259000
      }
     ]
    },
@@ -352,17 +352,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 78000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 108000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 150000
      }
     ]
    },
@@ -378,17 +378,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 82000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 113000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 157000
      }
     ]
    },
@@ -404,17 +404,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 76000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 105000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 146000
      }
     ]
    },
@@ -430,17 +430,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 92000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 127000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 177000
      }
     ]
    },
@@ -456,17 +456,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 94000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 130000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 180000
      }
     ]
    },
@@ -482,17 +482,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 96000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 132000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 184000
      }
     ]
    },
@@ -508,17 +508,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 88000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 121000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 169000
      }
     ]
    },
@@ -534,17 +534,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 99000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 137000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 190000
      }
     ]
    },
@@ -560,17 +560,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 84000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 116000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 161000
      }
     ]
    },
@@ -586,17 +586,17 @@
      {
       "id": "12",
       "nombre": "10 a 12 porciones",
-      "precio": 85000
+      "precio": 91000
      },
      {
       "id": "20",
       "nombre": "15 a 20 porciones",
-      "precio": 118000
+      "precio": 126000
      },
      {
       "id": "30",
       "nombre": "25 a 30 porciones",
-      "precio": 165000
+      "precio": 175000
      }
     ]
    },

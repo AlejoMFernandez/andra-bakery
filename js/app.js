@@ -222,6 +222,8 @@
   /* ---------- píldora del panel: fuera del hero y del WOW en el celu ---------- */
   const enPantalla = new Set();
   const pillSegunVista = () => { if (abiertos) return; html.classList.toggle('sin-pill', celu() && enPantalla.size > 0); };
+  const cajaVisible = () => { const f = document.querySelector('.kit-fab'); html.classList.toggle('con-caja', !!(f && f.offsetParent && getComputedStyle(f).visibility !== 'hidden' && getComputedStyle(f).opacity !== '0')); };
+  setInterval(cajaVisible, 800);
   const ioPill = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? enPantalla.add(e.target) : enPantalla.delete(e.target)); pillSegunVista(); }, { threshold: .15 });
   ioPill.observe($('.hero')); ioPill.observe($('.escena')); ioPill.observe($('.pie'));
   const tope = $('#tope');
