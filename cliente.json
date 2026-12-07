@@ -1,0 +1,729 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "andra-bakery",
+ "nombre": "Andra Bakery",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "demoVersion": 1,
+ "whatsapp": "",
+ "instagram": "andrabakery",
+ "prefijoPedido": "AN",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo-azul.svg",
+  "logoPanel": "img/logo-crema.svg",
+  "logoClaro": "img/logo-crema.svg",
+  "favicon": "img/favicon.png",
+  "isotipo": "img/isotipo.svg",
+  "colores": {
+   "fondo": "#FBF3E6",
+   "superficie": "#FFFFFF",
+   "texto": "#141B4D",
+   "primario": "#1F2E9C",
+   "sobrePrimario": "#FFFFFF",
+   "acento": "#F5A8BC",
+   "sobreAcento": "#141B4D",
+   "borde": "#E3D8C4",
+   "suave": "#4A5080"
+  },
+  "fuentes": {
+   "titulos": "'Caprasimo', serif",
+   "texto": "'Gabarito', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "radio": "14px",
+   "sombra": "suave",
+   "borde": "2px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "11:00",
+    "18:00"
+   ]
+  ],
+  "mar": [
+   [
+    "10:00",
+    "19:00"
+   ]
+  ],
+  "mie": [
+   [
+    "10:00",
+    "19:00"
+   ]
+  ],
+  "jue": [
+   [
+    "10:00",
+    "19:00"
+   ]
+  ],
+  "vie": [
+   [
+    "10:00",
+    "19:00"
+   ]
+  ],
+  "sab": [
+   [
+    "10:00",
+    "19:00"
+   ]
+  ]
+ },
+ "reservas": {
+  "maxPersonas": 4,
+  "anticipacionMin": 1440,
+  "diasAdelante": 90
+ },
+ "eventosTipos": [
+  {
+   "id": "adultos",
+   "nombre": "Clase para adultos"
+  },
+  {
+   "id": "chicos",
+   "nombre": "Clase para chicos"
+  }
+ ],
+ "eventos": [
+  {
+   "id": "cl-macarons",
+   "tipo": "adultos",
+   "nombre": "Macarons de colores",
+   "fecha": "2026-12-12",
+   "hora": "15:00",
+   "cupo": 8,
+   "precio": 48000,
+   "descripcion": "Masa, manga y rellenos: te llevás tu caja de 12.",
+   "reserva": true
+  },
+  {
+   "id": "cl-chicos",
+   "tipo": "chicos",
+   "nombre": "Pastelería para chicos",
+   "fecha": "2026-12-19",
+   "hora": "11:00",
+   "cupo": 10,
+   "precio": 32000,
+   "descripcion": "De 7 a 12 años: decoran su propia mini torta.",
+   "reserva": true
+  },
+  {
+   "id": "cl-tortas",
+   "tipo": "adultos",
+   "nombre": "Tortas decoradas con puntilla",
+   "fecha": "2027-01-16",
+   "hora": "15:00",
+   "cupo": 8,
+   "precio": 56000,
+   "descripcion": "Crema, espátula y puntilla en relieve, como las del delantal.",
+   "reserva": true
+  }
+ ],
+ "pedidos": {
+  "salidas": [
+   "efectivo",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "aviso": "panel",
+  "sinPrecio": "a_confirmar",
+  "retiroHoy": {
+   "cadaMin": 30,
+   "prepMin": 20,
+   "asap": true
+  },
+  "encargo": {
+   "anticipacionHoras": 24,
+   "diasAdelante": 30,
+   "franjas": [
+    {
+     "id": "manana",
+     "nombre": "Mañana",
+     "desde": "10:00",
+     "hasta": "13:00"
+    },
+    {
+     "id": "tarde",
+     "nombre": "Tarde",
+     "desde": "13:00",
+     "hasta": "19:00"
+    }
+   ]
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference"
+  }
+ },
+ "destacados": [
+  {
+   "id": "mediodia",
+   "nombre": "Hoy al mediodía",
+   "ayuda": "Lo que sale hoy en el almuerzo.",
+   "campos": [
+    {
+     "id": "plato",
+     "label": "Plato del día"
+    },
+    {
+     "id": "platoDesc",
+     "label": "Cómo es",
+     "largo": true
+    },
+    {
+     "id": "sopa",
+     "label": "Sopa del día"
+    },
+    {
+     "id": "sopaDesc",
+     "label": "Cómo es",
+     "largo": true
+    }
+   ],
+   "valores": {
+    "plato": "Chicken Madras",
+    "platoDesc": "Curry de pollo picante con arroz especiado y cilantro.",
+    "sopa": "Zanahoria y albahaca",
+    "sopaDesc": "Con pan de la casa para mojar."
+   }
+  }
+ ],
+ "carta": {
+  "stock": true,
+  "stockAviso": 2,
+  "categorias": [
+   {
+    "id": "hoy",
+    "nombre": "Tortas para hoy"
+   },
+   {
+    "id": "mini",
+    "nombre": "Mini tortas"
+   },
+   {
+    "id": "panes",
+    "nombre": "Panes"
+   },
+   {
+    "id": "personalizadas",
+    "nombre": "Tortas personalizadas",
+    "anticipacionHoras": 72,
+    "sena": 0.5,
+    "tienda": true
+   }
+  ],
+  "productos": [
+   {
+    "id": "p-002",
+    "categoria": "personalizadas",
+    "nombre": "Rosas y puntilla",
+    "descripcion": "Crema blanca con puntilla en relieve, rosas naturales y un toque celeste en la base.",
+    "precio": null,
+    "foto": "img/t002.webp",
+    "estilo": "flores",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-026",
+    "categoria": "personalizadas",
+    "nombre": "Macarons en cascada",
+    "descripcion": "Torta alta con macarons rosados y flores que bajan por un costado, con filo dorado.",
+    "precio": null,
+    "foto": "img/t026.webp",
+    "estilo": "flores",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-059",
+    "categoria": "personalizadas",
+    "nombre": "Jardín con número",
+    "descripcion": "Crema verde agua con puntilla, rosas, macarons dorados y topper con el número.",
+    "precio": null,
+    "foto": "img/t059.webp",
+    "estilo": "flores",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-035",
+    "categoria": "personalizadas",
+    "nombre": "Bosque encantado",
+    "descripcion": "Dos pisos verdes con hongos, flores y hojas: para un cumple de cuento.",
+    "precio": null,
+    "foto": "img/t035.webp",
+    "estilo": "flores",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-007",
+    "categoria": "personalizadas",
+    "nombre": "Copos y frutas",
+    "descripcion": "Copos de crema dorados, crema batida y frutas frescas arriba.",
+    "precio": null,
+    "foto": "img/t007.webp",
+    "estilo": "frutas",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-017",
+    "categoria": "personalizadas",
+    "nombre": "Chocolate y frutos rojos",
+    "descripcion": "Bizcocho de chocolate con copos, frutas frescas y margaritas.",
+    "precio": null,
+    "foto": "img/t017.webp",
+    "estilo": "frutas",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-021",
+    "categoria": "personalizadas",
+    "nombre": "Frutillas y arándanos",
+    "descripcion": "Cobertura blanca lisa con corona de frutillas y arándanos.",
+    "precio": null,
+    "foto": "img/t021.webp",
+    "estilo": "frutas",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-060",
+    "categoria": "personalizadas",
+    "nombre": "Naranja y oro",
+    "descripcion": "Cobertura naranja intensa, borde dorado y macarons en cascada.",
+    "precio": null,
+    "foto": "img/t060.webp",
+    "estilo": "macarons",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-066",
+    "categoria": "personalizadas",
+    "nombre": "Verde agua",
+    "descripcion": "Puntilla verde agua, macarons de colores y frutillas en la corona.",
+    "precio": null,
+    "foto": "img/t066.webp",
+    "estilo": "macarons",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-082",
+    "categoria": "personalizadas",
+    "nombre": "Rosa empolvado",
+    "descripcion": "Rosa suave con confites, hojas de oro y macarons dorados.",
+    "precio": null,
+    "foto": "img/t082.webp",
+    "estilo": "macarons",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-027",
+    "categoria": "personalizadas",
+    "nombre": "Espejo rojo",
+    "descripcion": "Glaseado espejo negro con trazos rojos y un macaron dorado.",
+    "precio": null,
+    "foto": "img/t027.webp",
+    "estilo": "chocolate",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-045",
+    "categoria": "personalizadas",
+    "nombre": "Bombones y cinta",
+    "descripcion": "Rodeada de barritas, cubierta de bombones y con moño de cinta.",
+    "precio": null,
+    "foto": "img/t045.webp",
+    "estilo": "chocolate",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-001",
+    "categoria": "personalizadas",
+    "nombre": "Corazón con nombre",
+    "descripcion": "Corazón rosa con volados de crema y el nombre escrito arriba.",
+    "precio": null,
+    "foto": "img/t001.webp",
+    "estilo": "forma",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "p-028",
+    "categoria": "personalizadas",
+    "nombre": "Estrella dorada",
+    "descripcion": "Estrella cubierta en dorado con la frase que quieras en el centro.",
+    "precio": null,
+    "foto": "img/t028.webp",
+    "estilo": "forma",
+    "variantes": [
+     {
+      "id": "12",
+      "nombre": "10 a 12 porciones",
+      "precio": 85000
+     },
+     {
+      "id": "20",
+      "nombre": "15 a 20 porciones",
+      "precio": 118000
+     },
+     {
+      "id": "30",
+      "nombre": "25 a 30 porciones",
+      "precio": 165000
+     }
+    ]
+   },
+   {
+    "id": "redvelvet",
+    "categoria": "hoy",
+    "nombre": "Red Velvet",
+    "descripcion": "Bizcocho rojo y frosting de queso crema.",
+    "precio": 58000,
+    "foto": "img/v/v-redvelvet.webp",
+    "stock": 2,
+    "stockBase": 2
+   },
+   {
+    "id": "carrot",
+    "categoria": "hoy",
+    "nombre": "Carrot Cake",
+    "descripcion": "Zanahoria, nueces y especias con crema de queso.",
+    "precio": 58000,
+    "foto": "img/v/v-carrot.webp",
+    "stock": 1,
+    "stockBase": 1
+   },
+   {
+    "id": "maracuya",
+    "categoria": "hoy",
+    "nombre": "Maracuyá y choco blanco",
+    "descripcion": "Mousse de chocolate blanco con gelée de maracuyá.",
+    "precio": 58000,
+    "foto": "img/v/v-maracuya.webp",
+    "stock": 2,
+    "stockBase": 2
+   },
+   {
+    "id": "pistacho",
+    "categoria": "hoy",
+    "nombre": "Pistacho y frambuesa",
+    "descripcion": "Mousse de pistacho, centro de frambuesa y base crocante.",
+    "precio": 58000,
+    "foto": "img/v/v-pistacho.webp",
+    "stock": 1,
+    "stockBase": 1
+   },
+   {
+    "id": "truffada",
+    "categoria": "hoy",
+    "nombre": "Truffada",
+    "descripcion": "Chocolate por todos lados, con trufas arriba.",
+    "precio": 58000,
+    "foto": "img/v/v-truffada.webp",
+    "stock": 3,
+    "stockBase": 3
+   },
+   {
+    "id": "cheesecake",
+    "categoria": "hoy",
+    "nombre": "Cheesecake con frutas",
+    "descripcion": "Cheesecake horneado con frutillas, arándanos y kumquats.",
+    "precio": 58000,
+    "foto": "img/v/v-cheesecake.webp",
+    "stock": 2,
+    "stockBase": 2
+   },
+   {
+    "id": "limon",
+    "categoria": "mini",
+    "nombre": "Limón, jengibre y arándanos",
+    "descripcion": "Mini tarta con cúpula de limón y jengibre.",
+    "precio": 9800,
+    "foto": "img/v/m-limon.webp"
+   },
+   {
+    "id": "coco",
+    "categoria": "mini",
+    "nombre": "Coco, chocolate y oro",
+    "descripcion": "Mini torta de chocolate y coco con polvo de oro.",
+    "precio": 9800,
+    "foto": "img/v/m-coco.webp"
+   },
+   {
+    "id": "truffadita",
+    "categoria": "mini",
+    "nombre": "Truffadita",
+    "descripcion": "La Truffada en tamaño individual.",
+    "precio": 9200,
+    "foto": "img/v/m-truffadita.webp"
+   },
+   {
+    "id": "cheesecake",
+    "categoria": "mini",
+    "nombre": "Mini cheesecake",
+    "descripcion": "Cheesecake individual con frutillas.",
+    "precio": 9200,
+    "foto": "img/v/m-cheesecake.webp"
+   },
+   {
+    "id": "molde",
+    "categoria": "panes",
+    "nombre": "Pan de molde",
+    "descripcion": "Pan blanco de molde, para la semana.",
+    "precio": 7500,
+    "foto": "img/v/p-molde.webp"
+   },
+   {
+    "id": "pesto",
+    "categoria": "panes",
+    "nombre": "Pancitos de pesto",
+    "descripcion": "Espirales rellenos de pesto y tomates secos, por unidad.",
+    "precio": 2800,
+    "foto": "img/v/p-pesto.webp"
+   },
+   {
+    "id": "cuernitos",
+    "categoria": "panes",
+    "nombre": "Cuernitos",
+    "descripcion": "La docena, recién horneados.",
+    "precio": 12000,
+    "foto": "img/v/p-cuernitos.webp"
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu caja",
+  "verPedido": "Ver tu caja",
+  "carritoVacio": "Tu caja está vacía.",
+  "porEfectivo": "Pagás al retirar",
+  "porEfectivoSubSin": "En el local, cuando la retirás",
+  "notaPedido": "¿Qué va escrito en la torta? (o algo que tengamos que saber)"
+ }
+}
